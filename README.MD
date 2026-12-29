@@ -70,6 +70,7 @@ Currently working towards becoming a **Java Full Stack Developer**.
 ## 📚 Java Notes
 
 [📄 View Java Notes PDF](./YOUR-FILE-NAME.pdf)
+[PDF Link => Java Notes.pdf]
 
 ---
 
