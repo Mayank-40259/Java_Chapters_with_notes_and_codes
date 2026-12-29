@@ -66,6 +66,11 @@ I am a BCA student passionate about Java Programming and Software Development.
 
 Currently working towards becoming a **Java Full Stack Developer**.
 
+
+## 📚 Java Notes
+
+[📄 View Java Notes PDF](./YOUR-FILE-NAME.pdf)
+
 ---
 
 ⭐ This repository represents the beginning of my Java programming journey. More learning and projects ahead!
